@@ -1,6 +1,10 @@
 Release Note
 ==========
 
+## Version 1.1.4
+_2020-03-30_
+ * Adiscope sdk 내에서 google adid 추출에 실패하면 RuntimeException이 발생되도록 변경됨
+ * setUserId API의 userId 파라미터의 32자 length 제한이 제거됨(하지만 length가 너무 클 경우 문제가 발생할 소지가 있습니다)
 
 ## Version 1.1.1
 _2020-02-27_
