@@ -1,6 +1,14 @@
 Release Note
 ==========
 
+## Version 1.1.5
+_2020-05-15_
+ * Vungle network sdk 업데이트 : 6.4.11 -> 6.5.3 (use androidx)
+ * Mobvista network sdk 업데이트 : 9.12.7 -> 13.1.1 (use androidx)
+ * Vungle, Mobvista 연동가이드 설명 변경
+   * Vungle, Mobvista 새버전을 사용하기위해서는 앱내에 androidx 라이브러리가 포함되어야합니다.
+   * 앱 환경에 따라서 androidx migration이 필요할 수 있습니다. (https://developer.android.com/jetpack/androidx/migrate)
+
 ## Version 1.1.4
 _2020-03-30_
  * Adiscope sdk 내에서 google adid 추출에 실패하면 RuntimeException이 발생되도록 변경됨
