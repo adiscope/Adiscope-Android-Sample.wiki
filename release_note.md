@@ -1,6 +1,13 @@
 Release Note
 ==========
 
+## Version 1.1.6
+_2020-06-02_
+ * Adcolony network sdk 업데이트 : 3.3.10 -> 4.1.4 (for targetSdkVersion 29 requirement)
+ * Ironsource network sdk 업데이트 : 6.6.5 -> 6.16.1 (for targetSdkVersion 29 requirement)
+ * Fan network sdk 업데이트 : 5.5.0 -> 5.9.0 (for targetSdkVersion 29 requirement)
+ * changed offerwallAd.show API interface
+
 ## Version 1.1.5
 _2020-05-15_
  * Vungle network sdk 업데이트 : 6.4.11 -> 6.5.3 (use androidx)
