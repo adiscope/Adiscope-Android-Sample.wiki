@@ -2,6 +2,10 @@ Release Note
 ==========
 
 ## Version 1.1.7
+_2020-08-06_
+ * 오퍼월 - 기능 개선
+
+## Version 1.1.7
 _2020-06-23_
  * Interstitial 광고 타입 추가 및 Interstitial-Admob 네트워크 추가
  * 오퍼월 - 획득보상 표시 정책 변경
