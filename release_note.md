@@ -3,7 +3,7 @@ Release Note
 
 ## Version 1.5.8
 _2020-10-12_
- * Aiscope Unity sdk에서 오퍼월>참여목록>도움말>궁금해서 클릭시 발생하는 크래쉬 오류 수정
+ * Aiscope Unity sdk에서 오퍼월>참여목록>도움말>궁금해요 버튼 클릭시 발생하는 크래쉬 오류 수정
 
 ## Version 1.5.7
 _2020-09-28_
