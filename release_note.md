@@ -1,6 +1,11 @@
 Release Note
 ==========
 
+## Version 1.5.9
+_2020-10-22_
+ * 안드로이드 target sdk version 30 대응이 반영 된 각 네트워크 sdk 버전으로 update 
+ * vungle, fan, admob, unityads
+
 ## Version 1.5.8
 _2020-10-12_
  * 특정 유니티 앱 환경에서 오퍼월>참여목록>도움말>궁금해요 버튼 클릭시 크래쉬 발생하는 오류 수정
