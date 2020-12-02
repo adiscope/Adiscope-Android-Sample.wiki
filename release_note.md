@@ -1,5 +1,20 @@
 Release Note
 ==========
+## Version 1.6.2
+_2020-12-02_
+ * 이슈 수정 (오퍼월 최초 진입시 ADID 가져 오지 못하는 이슈 수정)
+
+## Version 1.6.1
+_2020-11-24_
+ * target sdk version 30 대응
+ * adcolony sdk version 변경 : 4.1.4 -> 4.3.0
+ * ironsouece sdk version 변경 : 6.16.1 -> 7.0.3
+ * 기타 사용성 개선
+
+## Version 1.6.0
+_2020-11-13_
+ * 멀티인스턴스 체계 적용
+ * 멀티인스턴스 체계 적용으로 안한 각 네트워크사의 adapter 구조 변경
 
 ## Version 1.5.9
 _2020-10-22_
