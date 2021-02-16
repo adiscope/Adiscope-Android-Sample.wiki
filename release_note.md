@@ -1,5 +1,10 @@
 Release Note
 ==========
+## Version 1.6.5
+_2021-02-16_
+ * 일부 세팅 환경에서 무한로딩 이슈 수정 
+ * target sdk 30 버전 이슈 대응
+
 ## Version 1.6.4
 _2021-01-12_
  * 신규 네트워크 (tapjoy, applovin) 추가
