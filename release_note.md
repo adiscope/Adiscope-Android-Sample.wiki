@@ -1,6 +1,10 @@
 Release Note
 ==========
 
+## Version 2.0.1
+_2021-06-08_
+ * admob timeout 설정
+
 ## Version 2.0.0
 _2021-06-02_
  * RV 구조 변경
