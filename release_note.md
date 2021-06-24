@@ -1,6 +1,11 @@
 Release Note
 ==========
 
+## Version 2.0.2
+_2021-06-24_
+ * 전체 네트워크에 대하여 timeout 설정
+ * 안정화
+
 ## Version 2.0.1
 _2021-06-08_
  * admob timeout 설정
