@@ -1,6 +1,10 @@
 Release Note
 ==========
 
+## Version 2.0.3.2
+_2021-09-07_
+ * RV initialize timeout 시간 추가
+
 ## Version 2.0.3.1
 _2021-08-12_
  * 오퍼월 구매형 아이템 이슈 수정
