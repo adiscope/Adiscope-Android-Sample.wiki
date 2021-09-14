@@ -1,6 +1,10 @@
 Release Note
 ==========
 
+## Version 2.0.3.3
+_2021-09-14_
+ * adid invalid 체크 제거
+
 ## Version 2.0.3.2
 _2021-09-07_
  * RV initialize timeout 시간 추가
