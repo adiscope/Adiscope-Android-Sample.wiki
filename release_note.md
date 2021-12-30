@@ -1,5 +1,30 @@
 Release Note
 ==========
+## Version 2.0.8.0
+_2021-12-30_
+ * Android 12 대응 및 기능개선
+
+## Version 2.0.7.1
+_2021-11-19_
+ * RV video show NPE 수정
+
+## Version 2.0.7.0
+_2021-11-15_
+ * IronSource sdk version up
+ * Vungle sdk version up
+ * RV 기능 개선
+
+
+## Version 2.0.6.1
+_2021-11-03_
+ * ADID 비활성화 안내 문구 변경
+
+
+## Version 2.0.6.0
+_2021-10-22_
+ * Android 12 네트워크 이슈 대응(UnityAds, Fan)
+ * Mobvista Sub Thread 이슈 대응
+
 ## Version 2.0.5.0
 _2021-10-01_
  * fan bidding 추가 
