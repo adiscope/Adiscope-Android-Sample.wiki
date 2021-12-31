@@ -3,8 +3,10 @@ Release Note
 ## Version 2.0.8.0
 _2021-12-30_
  * Android 12 대응 및 기능개선
+ * RV 및 Offerwall 기능 개선
+ * Adiscope Error에 XB3TraceID 추가
  * 구글 정책 대응 으로 query_all_pacakges 권한 제거
-
+ 
 ## Version 2.0.7.1
 _2021-11-19_
  * RV video show NPE 수정
