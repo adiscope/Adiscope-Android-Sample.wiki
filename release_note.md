@@ -1,5 +1,11 @@
 Release Note
-==========
+==========\
+## Version 2.0.9.0
+_2022-03-05_
+ * 구글 가족정책 대응
+ * admob, mobvista, vungle sdk update
+ * RV, Offerwall 이슈 대응 및 기능 개선
+
 ## Version 2.0.8.0
 _2021-12-30_
  * Android 12 대응 및 기능개선
