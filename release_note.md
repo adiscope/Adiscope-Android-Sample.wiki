@@ -1,5 +1,13 @@
 Release Note
-==========\
+==========
+> ## Version 2.1.0.0
+> _2022-04-01_
+> * chartboost RV 추가
+> * Vungle Interstitial 추가
+> * UnityAds, Ironsource sdk update
+> * 기타 이슈 대응 및 기능 개선
+
+
 ## Version 2.0.9.0
 _2022-03-05_
  * 구글 가족정책 대응
