@@ -1,5 +1,11 @@
 Release Note
 ==========
+> ## Version 2.1.1.0
+> _2022-04-28_
+> * RV Adapter 구조 변경
+> * Offerwall UI 개선
+> * ironsource manual load 방식으로 개선
+
 > ## Version 2.1.0.0
 > _2022-04-01_
 > * chartboost RV 추가
