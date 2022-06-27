@@ -1,5 +1,13 @@
-Release Note
+Release Notehttps://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
+
 ==========
+
+> ## Version 2.1.2.0
+> _2022-06-27_
+> * RV Adapter 이슈 수정
+> * 광고 네트워크 SDK 업데이트
+> * UnityAds Interstitial 추가
+
 > ## Version 2.1.1.0
 > _2022-04-28_
 > * RV Adapter 구조 변경
