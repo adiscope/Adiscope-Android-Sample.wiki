@@ -1,6 +1,9 @@
 Release Notehttps://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ==========
+> ## Version 2.1.2.1
+> _2022-07-12_
+> * 광고 네트워크 SDK 업데이트 Vungle, Fan
 
 > ## Version 2.1.2.0
 > _2022-06-27_
