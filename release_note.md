@@ -1,6 +1,9 @@
 Release Notehttps://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+> ## Version 2.1.3.1
+> *  오퍼월 신규 상품 단위 이슈 수정
+
 > ## Version 2.1.3.0
 > *  광고 네트워크 SDK 업데이트 AppLovin
 > *  오퍼월 신규 상품(CPCA) 출시 
