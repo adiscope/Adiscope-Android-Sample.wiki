@@ -1,6 +1,10 @@
 Release Notehttps://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+
+> ## Version 2.1.4.0
+> *  신규 네트워크 pangle 추가, 사용성 개선
+
 > ## Version 2.1.3.1
 > *  오퍼월 신규 상품 단위 이슈 수정
 
