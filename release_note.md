@@ -4,6 +4,7 @@ Release Notehttps://github.com/adiscope/Adiscope-Android-Sample/wiki/release_not
 
 > ## Version 2.1.5.0
 > *  Offerwall 멀티 유닛 적용
+> *  adcolony adapter 삭제
 
 > ## Version 2.1.4.0
 > *  신규 네트워크 pangle 추가, 사용성 개선
