@@ -1,6 +1,10 @@
 Release Notehttps://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+> ## Version 2.1.7.0
+> * 앱러빈 다이나믹 비드 보완
+> * Offerwall 상세화면 바로가기 기능 추가 
+> * NetworkSdk 업데이트
 
 > ## Version 2.1.6.0
 > *  앱러빈 다이나믹 비드 적용
