@@ -1,6 +1,19 @@
-Release Notehttps://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
+Release Note
+https://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+> ## Version 3.0.0.0
+> * MAX 3rd party bidder 추가 (Vungle, Pangle, Tapjoy)
+
+> ## Version 2.1.8.0
+> * Tapjoy Interstitial 추가
+> * Offerwall 상세화면 바로가기 기능 추가 (딥링크, 앱링크)
+
+> ## Version 2.1.7.2
+> * RV, Interstitial 실 로드 대기시간 지표 추가
+> * RV 성능 개선
+> * 이니셜라이즈 함수 추가
+
 > ## Version 2.1.7.1
 > * 앱러빈 다이나믹 비드 보완 소스 네트워크 추가 및 수정
 
