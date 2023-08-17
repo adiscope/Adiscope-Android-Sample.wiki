@@ -2,6 +2,11 @@ Release Note
 https://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+> ## Version 3.1.0
+> _2023-08-17_
+> * MAX 3rd party bidder 추가 (Google Bidding - Admob)
+> * chartboost SDK 업데이트 8.4.2 -> 9.2.1
+
 > ## Version 3.0.0.0
 > * MAX 3rd party bidder 추가 (Vungle, Pangle, Tapjoy)
 
