@@ -2,6 +2,14 @@ Release Note
 https://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+> ## Version 3.1.0 (hotfix v2)
+> _2023-11-17_
+> * adiscopeAndroid 업데이트 1.1.8 -> 1.1.9 (구글 플레이스토어 정책 사항 반영을 위한 앱링크 스킴 제거)
+
+> ## Version 3.1.0 (hotfix)
+> _2023-11-10_
+> * MAX 어댑터 업데이트 11.9.1 -> 11.9.2 (구글 플레이스토어 심사 제출 시 정책 위반으로 리젝되는 Inmobi bidder 제외)
+
 > ## Version 3.1.0
 > _2023-08-17_
 > * MAX 3rd party bidder 추가 (Google Bidding - Admob)
