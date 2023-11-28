@@ -8,7 +8,7 @@ https://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 > ## Version 3.1.0 (hotfix)
 > _2023-11-10_
-> * MAX 어댑터 업데이트 11.9.1 -> 11.9.2 (구글 플레이스토어 심사 제출 시 정책 위반으로 리젝되는 Inmobi bidder 제외)
+> * MAX 어댑터 업데이트 11.9.1 -> 11.9.2 (Inmobi bidder 제외)
 
 > ## Version 3.1.0
 > _2023-08-17_
