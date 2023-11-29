@@ -2,6 +2,14 @@ Release Note
 https://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+> ## Version 3.3.0
+> _2023-11-29_
+> * Rewarded Interstitial 추가
+> * Admob Dynamic Floor 추가
+> * 오퍼월 신규 광고 강조 추가
+> * admob (20.6.0 -> 22.3.0), ironsource (7.2.1 -> 7.5.1), smaato(max bidder) (22.1.0 -> 22.1.1) SDK 버전 업데이트
+> * tapjoy, inmobi, smaato 어댑터 제거
+
 > ## Version 3.1.0 (hotfix v2)
 > _2023-11-17_
 > * adiscopeAndroid 업데이트 1.1.8 -> 1.1.9 (구글 플레이스토어 정책 사항 반영을 위한 앱링크 스킴 제거)
