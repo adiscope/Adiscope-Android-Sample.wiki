@@ -2,6 +2,10 @@ Release Note
 https://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+> ## Version 3.3.1
+> _2023-12-05_
+> * 오퍼월 광고 목록 버그 수정
+
 > ## Version 3.3.0
 > _2023-11-29_
 > * Rewarded Interstitial 추가
