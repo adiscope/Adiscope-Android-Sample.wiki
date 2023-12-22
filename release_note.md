@@ -1,7 +1,6 @@
-Release Note
-https://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
+# Release Note
 
-====================================================
+
 > ## Version 3.3.2
 > _2023-12-22_
 > * 네트워크 SDK 버전 최신화
