@@ -2,6 +2,21 @@ Release Note
 https://github.com/adiscope/Adiscope-Android-Sample/wiki/release_note/_history
 
 ====================================================
+> ## Version 3.3.2
+> _2023-12-22_
+> * 네트워크 SDK 버전 최신화
+>  * applovin(waterfall): 11.9.0 -> 12.1.0
+>  * chartboost: 9.2.1 -> 9.3.1
+>  * ironsource: 7.5.1 -> 7.5.2
+>  * max(applovin bidding): 11.9.0 -> 12.1.0
+>    * smaato: 22.1.1.0 -> 22.5.0.0
+>    * fan: 6.13.7.0 -> 6.16.0.0
+>  * mobvista: 16.4.31 -> 16.5.91
+>  * pangle: 5.1.0.8 -> 5.6.0.3
+>  * vungle: 6.12.1 -> 7.1.0
+>  * unityads: 4.2.1 -> 4.6.1
+> * 비디오 볼륨의 on/off 기능 추가
+
 > ## Version 3.3.1
 > _2023-12-05_
 > * 오퍼월 광고 목록 버그 수정
