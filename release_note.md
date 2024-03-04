@@ -1,5 +1,7 @@
 # Release Note
-
+> ## Version 3.4.0
+> _2023-02-02_
+> * MAX 3rd party bidder 추가 (Verve)
 
 > ## Version 3.3.2
 > _2023-12-22_
