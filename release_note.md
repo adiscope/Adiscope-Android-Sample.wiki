@@ -1,4 +1,13 @@
 # Release Note
+> ## Version 3.5.1
+> _2023-03-19_
+> * setVolumeOff 지원 네트워크 확장 (Applovin, MAX, Mobvista)
+
+> ## Version 3.5.0
+> _2023-03-15_
+> * MAX 3rd party bidder 추가 (Inmobi)
+> * 오퍼월 버그 수정
+
 > ## Version 3.4.0
 > _2023-02-02_
 > * MAX 3rd party bidder 추가 (Verve)
