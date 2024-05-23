@@ -1,4 +1,15 @@
 # Release Note
+> ## Version 3.6.3
+> _2023-04-25_
+> * RV 버그 수정  
+>  * RV에서 isLoaded를 true로 반환하였으나 show fail이 발생하는 이슈 수정
+
+> ## Version 3.6.0
+> _2023-04-05_
+> * 어뷰징 방지를 위한 에뮬레이터 오퍼월 진입 제어 기능 추가
+> * MAX 3rd party bidder 추가 (UnityAds)
+> * AdmobDF 3rd party bidder 추가 (Pangle, Fan)
+
 > ## Version 3.5.1
 > _2023-03-19_
 > * setVolumeOff 지원 네트워크 확장 (Applovin, MAX, Mobvista)
