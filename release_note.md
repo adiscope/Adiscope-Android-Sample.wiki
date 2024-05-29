@@ -1,4 +1,16 @@
 # Release Note
+> ## Version 3.7.0
+> _2023-05-29_
+> * 오퍼월 내 RV 영역 추가
+>   * 우측 하단의 플로팅 버튼 클릭 시 RV 광고 시청 및 리워드 제공
+>   * 애디스콥 어드민 설정으로 플로팅 버튼 노출 제어
+> * AdmobDF 3rd party bidder 추가 (Vungle, Mobvista)
+>   * Admob Adapter: 22.3.0.2 -> 22.3.0.3
+> * Ironsource 어댑터 미지원
+>   * 기연동 되어있는 매체의 경우 해당 어댑터의 의존성 제거 필요
+> * RV 버그 수정
+>   * getXb3TraceId()의 NullPointerException 이슈 수정
+
 > ## Version 3.6.3
 > _2023-04-25_
 > * RV 버그 수정  
