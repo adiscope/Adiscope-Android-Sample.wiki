@@ -21,7 +21,7 @@ Release Note
 <br/>
 
 ## Change Log
-### 3.7.0 (2023-05-29)
+### 3.7.0 (2024-05-29)
 * 오퍼월 내 RV 영역 추가
   * 우측 하단의 플로팅 버튼 클릭 시 RV 광고 시청 및 리워드 제공
   * 애디스콥 어드민 설정으로 플로팅 버튼 노출 제어
@@ -40,25 +40,25 @@ Release Note
 
 <br/>
 
-### 3.6.0 (2023-04-05)
+### 3.6.0 (2024-04-05)
 * 어뷰징 방지를 위한 에뮬레이터 오퍼월 진입 제어 기능 추가
 * MAX 3rd party bidder 추가 (UnityAds)
 * AdmobDF 3rd party bidder 추가 (Pangle, Fan)
 
 <br/>
 
-### 3.5.1 (2023-03-19)
+### 3.5.1 (2024-03-19)
 * setVolumeOff 지원 네트워크 확장 (Applovin, MAX, Mobvista)
 
 <br/>
 
-### 3.5.0 (23-03-15)
+### 3.5.0 (2024-03-15)
 * MAX 3rd party bidder 추가 (Inmobi)
 * 오퍼월 버그 수정
 
 <br/>
 
-### 3.4.0 (2023-02-02)
+### 3.4.0 (2024-02-02)
 * MAX 3rd party bidder 추가 (Verve)
 
 <br/>
