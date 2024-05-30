@@ -34,7 +34,7 @@ Release Note
 
 <br/>
 
-### 3.6.3 (2023-04-25)
+### 3.6.3 (2024-04-25)
 * RV 버그 수정  
   * RV에서 isLoaded를 true로 반환하였으나 show fail이 발생하는 이슈 수정
 
