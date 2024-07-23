@@ -21,6 +21,27 @@ Release Note
 <br/>
 
 ## Change Log
+### 3.8.0 (2024-07-23)
+* 오퍼월 어뷰징 제어 기능 고도화
+* 오퍼월 내 RV 영역 고도화 및 버그 수정
+  * 플로팅 버튼 UI/UX 개선
+* Vungle SDK 업데이트
+  * Vungle Adapter: 7.1.0.0 → `7.3.2.0`
+  * Admob Adapter: 22.3.0.3 → `22.3.0.4`
+  * Admob Mediation Vungle Sdk: 7.1.0.0 -> `7.3.2.0`
+  * Max Mediation Vungle Sdk: 7.1.0.0 -> `7.3.2.2`
+* Applovin SDK 업데이트
+  * Applovin Adapter: 12.1.0.1 → `12.3.1.0`
+  * Max Adapter: 12.1.0.4 → `12.3.1.0`
+* MAX 3rd party bidder 추가
+  * APS: `9.10.1.1`
+  * BidMachine: `2.7.0.0`
+  * DT Exchange: `8.2.7.1`
+  * Ogury: `5.6.2.2`
+  * Moloco: `3.0.1.0`
+
+<br/>
+
 ### 3.7.0 (2024-05-29)
 * 오퍼월 내 RV 영역 추가
   * 우측 하단의 플로팅 버튼 클릭 시 RV 광고 시청 및 리워드 제공
