@@ -21,6 +21,29 @@ Release Note
 <br/>
 
 ## Change Log
+### 3.9.0 (2024-09-27)
+* 코어 SDK(`adiscopeCore`)의 minSdk 업데이트 (15 -> 21)
+* Rewarded Callback 시 지정한 값이 전달 되도록 추가
+* unityads 어댑터 미지원
+    * 기연동 되어있는 매체의 경우 해당 어댑터의 의존성 제거 필요
+* chartboost SDK 업데이트
+    * 9.3.1 -> `9.7.0`
+* pangle SDK 업데이트
+    * 5.6.0.3 → `6.1.0.9`
+* AdmobDF 3rd party bidder SDK 업데이트
+    * mobvista: 16.5.91.0 → `16.8.31.0`
+    * pangle: 5.6.0.3.0 → `6.1.0.9.0`
+* MAX 3rd party bidder SDK 업데이트
+    * mobvista: 16.5.91.0 → `16.8.31.0`
+    * pangle: 5.6.0.3.0 → `6.1.0.9.0`
+    * unityads: 4.6.1.0 → `4.12.2.0`
+    * inmobi: 10.6.6.0 → `10.7.5.0`
+    * bidmachine: 2.7.0.0 -> `3.0.0.0`
+    * verve: 2.20.0.0 -> `3.0.2.0`
+* 버그 수정 및 성능 개선
+
+<br/>
+
 ### 3.8.1 (2024-08-07)
 * RV 오류 수정
 
