@@ -23,6 +23,7 @@ Release Note
 ## Change Log
 ### 3.9.0 (2024-09-27)
 * 코어 SDK(`adiscopeCore`)의 minSdk 업데이트 (15 -> 21)
+* Adapter Version Check Log 추가 ([링크](https://github.com/adiscope/Adiscope-Android-Sample/blob/master/README.md#1-2-add-required-network-module))
 * Rewarded Callback 시 지정한 값이 전달 되도록 추가
 * unityads 어댑터 미지원
     * 기연동 되어있는 매체의 경우 해당 어댑터의 의존성 제거 필요
