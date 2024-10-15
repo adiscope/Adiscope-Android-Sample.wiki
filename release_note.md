@@ -24,6 +24,8 @@ Release Note
 ### 3.9.2 (2024-10-15)
 * max unityads bidder SDK 버전 원복 (`4.12.2` -> `4.6.1`)
 
+<br/>
+
 ### 3.9.0 (2024-09-27)
 * 코어 SDK(`adiscopeCore`)의 minSdk 업데이트 (15 -> 21)
 * Adapter Version Check Log 추가 ([링크](https://github.com/adiscope/Adiscope-Android-Sample/blob/master/README.md#1-2-add-required-network-module))
