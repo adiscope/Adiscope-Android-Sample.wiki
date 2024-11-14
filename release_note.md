@@ -21,6 +21,21 @@ Release Note
 <br/>
 
 ## Change Log
+### 3.10.1 (2024-11-14)
+* RV 크래시 이슈 수정
+  * admob 이닛 시 간헐적으로 비딩 정보가 비어있는 경우의 예외 조건 처리
+
+<br/>
+
+### 3.10.0 (2024-11-14)
+* compileSdk 업데이트 (33 -> `34`)
+* 이벤트 페이지 추가 ([AdEvent](https://github.com/adiscope/Adiscope-Android-Sample?tab=readme-ov-file#ad-event))
+* applovin, mobvista, fan 어댑터 미지원
+  * 기연동 되어있는 매체의 경우 해당 어댑터의 의존성 제거 필요
+* 버그 수정
+
+<br/>
+
 ### 3.9.2 (2024-10-15)
 * max unityads bidder SDK 버전 원복 (`4.12.2` -> `4.6.1`)
 
