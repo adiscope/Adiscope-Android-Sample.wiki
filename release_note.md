@@ -18,9 +18,12 @@ Release Note
 </div>
 </details>
 
+## Change Log
+### 3.10.4 (2025-01-14)
+* MAX - fyber(DT Exchange) 어댑터 제거
+
 <br/>
 
-## Change Log
 ### 3.10.3 (2024-12-20)
 * `Rewarded Video` 버그 수정
 
@@ -44,6 +47,11 @@ Release Note
 * applovin, mobvista, fan 어댑터 미지원
   * 기연동 되어있는 매체의 경우 해당 어댑터의 의존성 제거 필요
 * 버그 수정
+
+<br/>
+
+### 3.9.4 (2025-01-14)
+* MAX - fyber(DT Exchange) 어댑터 제거
 
 <br/>
 
@@ -79,6 +87,11 @@ Release Note
     * bidmachine: 2.7.0.0 -> `3.0.0.0`
     * verve: 2.20.0.0 -> `3.0.2.0`
 * 버그 수정 및 성능 개선
+
+<br/>
+
+### 3.8.4 (2025-01-14)
+* MAX - fyber(DT Exchange) 어댑터 제거
 
 <br/>
 
