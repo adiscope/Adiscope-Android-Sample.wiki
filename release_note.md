@@ -19,6 +19,11 @@ Release Note
 </details>
 
 ## Change Log
+### 3.10.5 (2025-02-17)
+* RV 버그 수정
+
+<br/>
+
 ### 3.10.4 (2025-01-14)
 * MAX - fyber(DT Exchange) 어댑터 제거
 
