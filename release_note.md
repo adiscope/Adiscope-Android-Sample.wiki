@@ -19,6 +19,13 @@ Release Note
 </details>
 
 ## Change Log
+### 4.0.0 (2025-02-19)
+* 오퍼월 개편
+* MAX 3rd party bidder 추가
+  * Google Admanager: `22.3.0.0`
+
+<br/>
+
 ### 3.10.5 (2025-02-17)
 * RV 버그 수정
 
