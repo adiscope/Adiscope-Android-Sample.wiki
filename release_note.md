@@ -19,6 +19,11 @@ Release Note
 </details>
 
 ## Change Log
+### 4.1.2 (2025-03-05)
+* MAX 비더 제거 - moloco
+
+<br/>
+
 ### 4.1.0 (2025-02-25)
 * 네트워크 SDK 업데이트
   * admob: 22.3.0.0 → `23.5.0.0`
