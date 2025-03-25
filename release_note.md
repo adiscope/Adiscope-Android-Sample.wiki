@@ -19,6 +19,16 @@ Release Note
 </details>
 
 ## Change Log
+### 4.1.4 (2025-03-25)
+* 버그 수정
+
+<br/>
+
+### 4.1.3 (2025-03-07)
+* MAX 비더 추가 - moloco
+
+<br/>
+
 ### 4.1.2 (2025-03-05)
 * MAX 비더 제거 - moloco
 
