@@ -19,6 +19,20 @@ Release Note
 </details>
 
 ## Change Log
+### 4.2.0 (2025-04-18)
+* 네트워크 SDK 업데이트
+  * mobvista: 16.8.61 → `16.9.41`
+  * pangle: 6.3.0.4 → `6.5.0.4`
+  * verve: 3.1.0 → `3.3.0`
+  * unityads: 4.12.4 → `4.13.2`
+* MAX 3rd party bidder 추가
+  * chartboost: `9.8.2.1`
+  * ironsource: `8.7.0.0.0`
+  * yandex: `7.9.0.1`
+* 버그 수정
+
+<br/>
+
 ### 4.1.5 (2025-03-31)
 * 버그 수정
 
