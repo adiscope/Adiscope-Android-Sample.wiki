@@ -21,7 +21,7 @@ Release Note
 ## Change Log
 ### 4.3.0 (2025-05-22)
 * 버그 수정 및 성능 개선
-* edge-to-edge 대응 (오퍼월)
+* 오퍼월 UI 수정 (edge-to-edge)
 
 <br/>
 
