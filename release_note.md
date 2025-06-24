@@ -44,6 +44,7 @@ Release Note
   * ironsource: `8.7.0` -> `8.9.1`
   * yandex: `7.9.0` -> `7.13.0`
 * 마이너 버그 수정
+* 오퍼월 UI 개선
 
 <br/>
 
