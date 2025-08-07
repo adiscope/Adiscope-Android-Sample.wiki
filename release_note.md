@@ -19,6 +19,11 @@ Release Note
 </details>
 
 ## Change Log
+### 4.5.2 (2025-08-07)
+* 오퍼월 마이너 버그 수정
+
+<br/>
+
 ### 4.5.0 (2025-07-11)
 * Android 15 정책 대응 - 16KB 메모리 페이지 지원
 * MAX 비더 제거 (verve)
