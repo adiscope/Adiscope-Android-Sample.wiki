@@ -19,6 +19,11 @@ Release Note
 </details>
 
 ## Change Log
+### 4.5.3 (2025-09-02)
+* MAX 비더 제거 (yandex)
+
+<br/>
+
 ### 4.5.2 (2025-08-07)
 * 오퍼월 마이너 버그 수정
 
