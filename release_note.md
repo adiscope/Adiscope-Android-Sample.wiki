@@ -19,6 +19,18 @@ Release Note
 </details>
 
 ## Change Log
+### 5.0.0 (2025-11-27)
+* RV 로직 개선
+* 버그 수정
+* MAX 비더 추가
+  * Bigo: `5.5.1`
+  * Line: `2.9.20250110`
+  * Pubmatic: `4.9.1`
+* pangle SDK 업데이트
+  * 7.2.0.4 -> `7.7.0.2`
+
+<br/>
+
 ### 4.5.3 (2025-09-02)
 * MAX 비더 제거 (yandex)
 
