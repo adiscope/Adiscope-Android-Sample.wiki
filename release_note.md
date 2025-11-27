@@ -21,6 +21,7 @@ Release Note
 ## Change Log
 ### 5.0.0 (2025-11-27)
 * RV 로직 개선
+* `adiscopeCore` 모듈에 JNI 기능 추가
 * 버그 수정
 * MAX 비더 추가
   * Bigo: `5.5.1`
