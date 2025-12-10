@@ -2,6 +2,15 @@ Release Note
 ============
 
 ## Change Log
+### 5.1.0 (2025-12-10)
+* RV 신규 네트워크 어댑터 추가 (tnkpub) 및 RV 인하우스 기능 지원
+  * tnkpub: 7.25.01.0
+* bom 배포방식 지원 ([Link](https://github.com/adiscope/Adiscope-Android-Sample?tab=readme-ov-file#1-1-add-adiscope-module))
+* RV/인터스티셜 연동 작업 간소화 기능 지원 ([Link](https://github.com/adiscope/Adiscope-Android-Sample/blob/master/docs/video_simple_integration.md))
+* BuildConfig 마이그레이션
+
+<br/>
+
 ### 5.0.0 (2025-11-27)
 * RV 로직 개선
 * `adiscopeCore` 모듈에 JNI 기능 추가
