@@ -2,6 +2,12 @@ Release Note
 ============
 
 ## Change Log
+### 5.1.2 (2026-01-06)
+* tnkpub SDK 업데이트
+  * tnkpub: 7.25.02.0 → 7.25.03.0
+
+<br/>
+
 ### 5.1.1 (2025-12-15)
 * tnkpub SDK 업데이트
   * tnkpub: 7.25.01.0 → 7.25.02.0
@@ -14,6 +20,12 @@ Release Note
 * bom 배포방식 지원 ([Link](https://github.com/adiscope/Adiscope-Android-Sample?tab=readme-ov-file#1-1-add-adiscope-module))
 * RV/인터스티셜 연동 작업 간소화 기능 지원 ([Link](https://github.com/adiscope/Adiscope-Android-Sample/blob/master/docs/video_simple_integration.md))
 * BuildConfig 마이그레이션
+
+<br/>
+
+### 5.0.1 (2026-01-06)
+* `RewardedVideoAd.show(activity)`, `InterstitialAd.show(activity)` 함수 추가
+* Max Creative Debugger 비활성화
 
 <br/>
 
