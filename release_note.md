@@ -23,6 +23,11 @@ Release Note
 
 <br/>
 
+### 5.0.2 (2026-01-06)
+* 인터스티셜 버그 수정
+
+<br/>
+
 ### 5.0.1 (2026-01-06)
 * `RewardedVideoAd.show(activity)`, `InterstitialAd.show(activity)` 함수 추가
 * Max Creative Debugger 비활성화
