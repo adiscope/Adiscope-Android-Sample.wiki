@@ -2,6 +2,34 @@ Release Note
 ============
 
 ## Change Log
+### 5.2.0 (2026-02-23)
+- MAX Creative Debugger 비활성화
+- admob dynamic bid 제거
+- MAX 비더 추가 (verve)
+  - verve: `5.5.1`
+- 네트워크 SDK 버전 업데이트
+  - admob: 24.4.0 -> `24.8.0`
+  - chartboost: 9.8.3 -> `9.11.0`
+  - pangle: 7.7.0.2 -> `7.8.5.2`
+  - vungle: 7.5.0 -> `7.6.3`
+  - applovin: 13.3.1 -> `13.5.1`
+  - facebook: 6.20.0 -> `6.21.0`
+  - mintegral: 16.9.71 -> `17.0.61`
+  - unityads: 4.15.0 -> `4.16.5`
+  - inmobi: 10.8.3 -> `11.1.0`
+  - aps: 11.0.1 -> `11.1.1`
+  - bidmachine: 3.3.0 -> `3.5.1`
+  - dt exchange: 8.3.7 -> `8.4.2`
+  - ogury: 6.0.1 -> `6.2.1`
+  - moloco: 3.10.0 -> `4.4.0`
+  - ironsource: 8.9.1 -> `9.2.0`
+  - bigo: 5.5.1 -> `5.6.2`
+  - line: 2.9.20250110 -> `2.9.20251028`
+  - pubmatic: 4.9.1 -> `4.11.0`
+- 버그 수정
+
+<br/>
+
 ### 5.1.2 (2026-01-06)
 * tnkpub SDK 업데이트
   * tnkpub: 7.25.02.0 → 7.25.03.0
