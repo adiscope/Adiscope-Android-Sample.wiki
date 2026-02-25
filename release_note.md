@@ -6,7 +6,7 @@ Release Note
 - MAX Creative Debugger 비활성화
 - admob dynamic bid 제거
 - MAX 비더 추가 (verve)
-  - verve: `5.5.1`
+  - verve: `3.7.1`
 - 네트워크 SDK 버전 업데이트
   - admob: 24.4.0 -> `24.8.0`
   - chartboost: 9.8.3 -> `9.11.0`
