@@ -4,7 +4,7 @@ Release Note
 ## Change Log
 ### 5.3.0 (2026-04-16)
 - 오퍼월 V2 > 탑캐러셀 확장형 타입 추가
-- SetUserIdChild() 신규 인터페이스 함수 추가 ([Link](https://github.com/adiscope/Adiscope-Android-Sample?tab=readme-ov-file#3-set-user-info))
+- setUserIdChild() 신규 인터페이스 함수 추가 ([Link](https://github.com/adiscope/Adiscope-Android-Sample?tab=readme-ov-file#3-set-user-info))
 - MAX moloco, unityads SDK 업데이트
     - moloco: 4.4.0 → `4.5.0`
     - unityads: 4.16.5 → `4.16.6`
