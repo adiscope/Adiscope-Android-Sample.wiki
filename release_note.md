@@ -2,6 +2,38 @@ Release Note
 ============
 
 ## Change Log
+### 5.4.0 (2026-06-24)
+- RI 신규 인터페이스 추가 (`load`, `isLoaded`, `showWithPopup`) ([Link](https://github.com/adiscope/Adiscope-Android-Sample#rewarded-interstitial-ads))
+  - 기존 `show()`에서 인트로스크린 제거, 팝업 노출 기능은 `showWithPopup()`으로 분리
+  - show fail 혹은 광고 시청 후 내부적으로 같은 유닛을 재로드하는 기능 제거
+- 신규 에러코드 `INSUFFICIENT_MEMORY`(13) 추가 ([Link](https://github.com/adiscope/Adiscope-Android-Sample/blob/master/docs/error_info.md))
+- 빌드 환경 최신화
+  - AGP: 8.6.1 → 8.11.1
+  - Gradle: 8.7 → 8.13
+  - Kotlin: 2.0.0 → 2.2.21
+  - targetSdk: 35 → 36
+  - JDK: 1.8 → 17
+- 네트워크 SDK 업데이트
+  - admob: 24.8.0 → `25.2.0`
+  - applovin: 13.5.1 → `13.6.2`
+  - pangle: 7.8.5.2 → `7.9.1.3`
+  - vungle: 7.6.3 → `7.7.3`
+  - tnkpub: 7.25.03 → `7.25.05`
+  - mobvista: 17.0.61 → `17.1.51`
+  - inmobi: 11.1.0 → `11.2.0`
+  - verve: 3.7.1 → `3.8.1`
+  - bidmachine: 3.5.1 → `3.6.1`
+  - dt exchange: 8.4.2 → `8.4.4`
+  - ogury: 6.2.1 → `6.2.2`
+  - moloco: 4.5.0 → `4.8.0`
+  - ironsource: 9.2.0 → `9.4.0.0`
+  - bigo: 5.6.2 → `5.8.2`
+  - line: 2.9.20251028 → `3000.0.1`
+- MAX smaato, aps 비더 제거
+- 마이너 버그 수정
+
+<br/>
+
 ### 5.3.0 (2026-04-16)
 - 오퍼월 V2 > 탑캐러셀 확장형 타입 추가
 - setUserIdChild() 신규 인터페이스 함수 추가 ([Link](https://github.com/adiscope/Adiscope-Android-Sample?tab=readme-ov-file#3-set-user-info))
