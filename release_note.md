@@ -2,6 +2,13 @@ Release Note
 ============
 
 ## Change Log
+### 5.4.3 (2026-07-30)
+- 오퍼월 V2 > 탑캐러셀 확장형 타입 관련 크래시 수정
+  - 이미지 처리 방식 개선
+  - targetSdk 36 세로모드 고정 설정값 추가 (`PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY="true"`)
+
+<br/>
+
 ### 5.4.0 (2026-06-24)
 - RI 신규 인터페이스 추가 (`load`, `isLoaded`, `showWithPopup`) ([Link](https://github.com/adiscope/Adiscope-Android-Sample#rewarded-interstitial-ads))
   - 기존 `show()`에서 인트로스크린 제거, 팝업 노출 기능은 `showWithPopup()`으로 분리
@@ -31,6 +38,13 @@ Release Note
   - line: 2.9.20251028 → `3000.0.1`
 - MAX smaato, aps 비더 제거
 - 마이너 버그 수정
+
+<br/>
+
+### 5.3.2 (2026-07-30)
+- 오퍼월 V2 > 탑캐러셀 확장형 타입 관련 크래시 수정
+  - 이미지 처리 방식 개선
+  - targetSdk 36 세로모드 고정 설정값 추가 (`PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY="true"`)
 
 <br/>
 
