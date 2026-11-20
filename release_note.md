@@ -2,6 +2,24 @@ Release Note
 ============
 
 ## Change Log
+### 5.6.0 (2026-11-20)
+- 오퍼월 V2 > 적응형 가로모드 지원
+  - 어드민 화면 방향 설정에 따라 적응형 가로/세로모드 적용
+- 오퍼월 V2 > placement 파라미터를 받는 `show`·`showDetail` 함수 추가 ([Link](https://github.com/adiscope/Adiscope-Android-Sample#show-with-placement))
+  - 영문 대소문자·숫자 외 문자가 있으면 `INVALID_REQUEST`로 show 실패
+- 오퍼월 V2 마이너 버그 수정
+- RV/Inter/RI > 네트워크사의 닫힘 콜백이 일정 시간 오지 않으면 노출 상태를 초기화하도록 개선 (RV·RI 3분, Inter 1분)
+- 애디스콥 모듈 컨슈머 프로가드 규칙 정리
+  - `adiscopeCore`의 gms 유지 범위 축소, 네트워크 어댑터 규칙 최신화, DEX 최적화 (R 클래스 정리)
+- 네트워크 SDK 업데이트
+  - vungle: 7.7.3 → `7.7.8`
+  - inmobi: 11.2.0 → `11.5.0`
+  - ironsource: 9.4.0 → `9.6.0`
+  - dt exchange: 8.4.4 → `8.4.7`
+  - pubmatic: 4.11.0 → `5.4.1`
+
+<br/>
+
 ### 5.5.0 (2026-09-15)
 - 이니셜라이즈 동작 개선
   - 이니셜라이즈 전 getInstance() 호출 시 `null`을 반환하던 동작 개선
